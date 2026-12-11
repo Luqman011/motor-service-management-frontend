@@ -1,0 +1,162 @@
+.owners-page {
+    width: 100%;
+}
+
+.owners-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.owners-heading h1 {
+    font-size: 26px;
+    color: #172554;
+    margin-bottom: 6px;
+}
+
+.owners-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.add-owner-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.add-owner-btn:hover {
+    background: #1d4ed8;
+}
+
+.owners-table-container {
+    background: white;
+    border-radius: 8px;
+    padding: 22px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.table-heading h3 {
+    color: #172554;
+    font-size: 17px;
+}
+
+.table-heading span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.owners-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.owners-table th {
+    background: #f1f5f9;
+    color: #475569;
+    padding: 14px;
+    font-size: 13px;
+}
+
+.owners-table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #334155;
+    font-size: 14px;
+}
+
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 7px 11px;
+    border-radius: 4px;
+    margin-right: 6px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.edit-btn:disabled,
+.delete-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.owners-pagination {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.owners-pagination button {
+    padding: 9px 14px;
+    background: #172554;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.owners-pagination button:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+}
+
+.owners-pagination span {
+    color: #475569;
+    font-size: 13px;
+}
+
+.owners-message {
+    padding: 25px;
+    text-align: center;
+    color: #64748b;
+}
+
+.owners-error {
+    padding: 20px;
+    color: #b91c1c;
+    background: #fee2e2;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .owners-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .owners-table-container {
+        padding: 12px;
+    }
+}
