@@ -1,1 +1,0 @@
-# motor-service-management-frontend
