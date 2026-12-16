@@ -43,8 +43,21 @@ body {
     font-size: 15px;
 }
 
-.sidebar button:hover,
-.sidebar button.active {
+.sidebar nav a {
+    display: block;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: white;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
     background: #2563eb;
 }
 

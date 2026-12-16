@@ -1,5 +1,5 @@
-import { useState } from "react";
-import Sidebar from "./components/Sidebar";
+import { Routes, Route } from "react-router-dom";
+import MainLayout from "./components/MainLayout";
 import Dashboard from "./pages/Dashboard";
 import Owners from "./pages/Owners";
 import Vehicles from "./pages/Vehicles";
@@ -8,50 +8,30 @@ import RepairJobs from "./pages/RepairJobs";
 import SpareParts from "./pages/SpareParts";
 import Reports from "./pages/Reports";
 
-import "./styles/App.css";
+function NotFound() {
+    return (
+        <div>
+            <h1>404 - Page Not Found</h1>
+            <p>The page you are looking for does not exist.</p>
+        </div>
+    );
+}
 
 function App() {
-
-    const [activePage, setActivePage] = useState("Dashboard");
-
-    const renderPage = () => {
-        switch (activePage) {
-            case "Dashboard":
-                return <Dashboard />;
-            case "Owners":
-                return <Owners />;
-            case "Vehicles":
-                return <Vehicles />;
-            case "Mechanics":
-                return <Mechanics />;
-            case "Repair Jobs":
-                return <RepairJobs />;
-            case "Spare Parts":
-                return <SpareParts />;
-            case "Reports":
-                return <Reports />;
-            default:
-                return <Dashboard />;
-        }
-    };
-
     return (
-        <div className="app-container">
-            <Sidebar
-                activePage={activePage}
-                setActivePage={setActivePage}
-            />
+        <Routes>
+            <Route element={<MainLayout />}>
+                <Route path="/" element={<Dashboard />} />
+                <Route path="/owners" element={<Owners />} />
+                <Route path="/vehicles" element={<Vehicles />} />
+                <Route path="/mechanics" element={<Mechanics />} />
+                <Route path="/repair-jobs" element={<RepairJobs />} />
+                <Route path="/spare-parts" element={<SpareParts />} />
+                <Route path="/repair-reports" element={<Reports />} />
+            </Route>
 
-            <main className="main-content">
-                <header className="top-header">
-                    <h2>{activePage}</h2>
-                </header>
-
-                <section className="page-content">
-                    {renderPage()}
-                </section>
-            </main>
-        </div>
+            <Route path="*" element={<NotFound />} />
+        </Routes>
     );
 }
 
