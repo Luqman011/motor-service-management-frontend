@@ -20,8 +20,10 @@ const deleteOwner = (id) => {
     return api.delete(`/owners/${id}`);
 };
 
-const getPaginatedOwners = (page, size) => {
-    return api.get(`/owners/paginated?page=${page}&size=${size}`);
+const getPaginatedOwners = (page, size = 5) => {
+    return api.get("/owners/paginated", {
+        params: { page, size }
+    });
 };
 
 export default {
