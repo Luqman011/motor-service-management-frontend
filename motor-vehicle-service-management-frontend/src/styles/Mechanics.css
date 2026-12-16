@@ -1,0 +1,134 @@
+.mechanics-container {
+    width: 100%;
+}
+
+.mechanics-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.mechanics-header h1 {
+    margin-bottom: 8px;
+}
+
+.mechanics-header p {
+    color: #6b7280;
+}
+
+.mechanics-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+}
+
+.mechanics-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.mechanics-table th,
+.mechanics-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.mechanics-table th {
+    background: #f9fafb;
+    font-weight: 600;
+}
+
+.mechanics-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.mechanics-empty {
+    text-align: center !important;
+    color: #6b7280;
+}
+
+.mechanics-error {
+    color: #dc2626;
+    margin-bottom: 15px;
+}
+
+.mechanic-add-button,
+.mechanic-form-actions button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.mechanic-add-button:hover,
+.mechanic-form-actions button:hover {
+    background: #1d4ed8;
+}
+
+.mechanic-form-container {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.mechanic-form-container h2 {
+    margin-bottom: 20px;
+}
+
+.mechanic-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.mechanic-form-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.mechanic-form-grid label {
+    font-weight: 600;
+}
+
+.mechanic-form-grid input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+}
+
+.mechanic-form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.mechanic-form-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.mechanic-form-actions .mechanic-cancel-button {
+    background: #6b7280;
+}
+
+.mechanics-success {
+    color: #15803d;
+    background: #dcfce7;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 650px) {
+    .mechanic-form-grid {
+        grid-template-columns: 1fr;
+    }
+}
