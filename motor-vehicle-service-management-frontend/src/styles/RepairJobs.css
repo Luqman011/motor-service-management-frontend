@@ -1,0 +1,176 @@
+.repair-jobs-container {
+    width: 100%;
+}
+
+.repair-jobs-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.repair-jobs-header h1 {
+    margin-bottom: 8px;
+}
+
+.repair-jobs-header p {
+    color: #6b7280;
+}
+
+.repair-jobs-filter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.repair-jobs-filter label {
+    font-weight: 600;
+}
+
+.repair-jobs-filter select {
+    padding: 9px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    min-width: 200px;
+}
+
+.repair-jobs-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+}
+
+.repair-jobs-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.repair-jobs-table th,
+.repair-jobs-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.repair-jobs-table th {
+    background: #f9fafb;
+    font-weight: 600;
+}
+
+.repair-jobs-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.repair-jobs-empty {
+    text-align: center !important;
+    color: #6b7280;
+}
+
+.repair-jobs-error {
+    color: #dc2626;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 650px) {
+    .repair-jobs-filter {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .repair-jobs-filter select {
+        width: 100%;
+    }
+}
+.add-btn {
+    padding: 10px 16px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #1d4ed8;
+}
+
+.repair-job-form-container {
+    background: white;
+    padding: 22px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.repair-job-form-container h2 {
+    margin-bottom: 20px;
+}
+
+.repair-job-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.repair-job-form-container .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.repair-job-form-container .form-group label {
+    font-weight: 600;
+}
+
+.repair-job-form-container input,
+.repair-job-form-container select,
+.repair-job-form-container textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+}
+
+.repair-job-form-container .full-width {
+    grid-column: 1 / -1;
+}
+
+.repair-job-form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.repair-job-form-actions button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.repair-job-form-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.repair-job-form-actions .cancel-btn {
+    background: #6b7280;
+}
+
+.repair-jobs-message {
+    color: #15803d;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 650px) {
+    .repair-job-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .repair-job-form-container .full-width {
+        grid-column: auto;
+    }
+}
