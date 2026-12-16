@@ -54,3 +54,88 @@
     color: #dc2626;
     margin-bottom: 15px;
 }
+
+.spare-part-add-button,
+.spare-part-form-actions button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.spare-part-add-button:hover,
+.spare-part-form-actions button:hover {
+    background: #1d4ed8;
+}
+
+.spare-part-form-container {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.spare-part-form-container h2 {
+    margin-bottom: 20px;
+}
+
+.spare-part-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.spare-part-form-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.spare-part-form-grid label {
+    font-weight: 600;
+}
+
+.spare-part-form-grid input,
+.spare-part-form-grid select,
+.spare-part-form-grid textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+}
+
+.spare-part-form-grid textarea {
+    min-height: 42px;
+    resize: vertical;
+}
+
+.spare-part-form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.spare-part-form-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.spare-part-form-actions .spare-part-cancel-button {
+    background: #6b7280;
+}
+
+.spare-parts-success {
+    color: #15803d;
+    background: #dcfce7;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 650px) {
+    .spare-part-form-grid {
+        grid-template-columns: 1fr;
+    }
+}
