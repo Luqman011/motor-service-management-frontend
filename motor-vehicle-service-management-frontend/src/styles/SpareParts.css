@@ -1,0 +1,56 @@
+.spare-parts-container {
+    width: 100%;
+}
+
+.spare-parts-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.spare-parts-header h1 {
+    margin-bottom: 8px;
+}
+
+.spare-parts-header p {
+    color: #6b7280;
+}
+
+.spare-parts-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+}
+
+.spare-parts-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.spare-parts-table th,
+.spare-parts-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.spare-parts-table th {
+    background: #f9fafb;
+    font-weight: 600;
+}
+
+.spare-parts-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.spare-parts-empty {
+    text-align: center !important;
+    color: #6b7280;
+}
+
+.spare-parts-error {
+    color: #dc2626;
+    margin-bottom: 15px;
+}
