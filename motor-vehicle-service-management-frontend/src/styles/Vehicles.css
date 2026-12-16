@@ -1,0 +1,188 @@
+.vehicles-container {
+    width: 100%;
+}
+
+.vehicles-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.vehicles-header h1 {
+    margin-bottom: 8px;
+}
+
+.vehicles-header p {
+    color: #6b7280;
+}
+
+.vehicles-filter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.vehicles-filter label {
+    font-weight: 600;
+}
+
+.vehicles-filter select {
+    padding: 9px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    min-width: 220px;
+}
+
+.vehicles-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+}
+
+.vehicles-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.vehicles-table th,
+.vehicles-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.vehicles-table th {
+    background: #f9fafb;
+    font-weight: 600;
+}
+
+.vehicles-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.vehicles-empty {
+    text-align: center !important;
+    color: #6b7280;
+}
+
+.vehicles-error {
+    color: #dc2626;
+    margin-bottom: 15px;
+}
+
+.vehicle-add-button,
+.vehicle-form-actions button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.vehicle-add-button:hover,
+.vehicle-form-actions button:hover {
+    background: #1d4ed8;
+}
+
+.vehicle-form-container {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.vehicle-form-container h2 {
+    margin-bottom: 20px;
+}
+
+.vehicle-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.vehicle-form-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.vehicle-form-grid label {
+    font-weight: 600;
+}
+
+.vehicle-form-grid input,
+.vehicle-form-grid select {
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.vehicle-form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.vehicle-form-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.vehicle-form-actions .vehicle-cancel-button {
+    background: #6b7280;
+}
+
+.vehicles-success {
+    color: #15803d;
+    background: #dcfce7;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 650px) {
+    .vehicle-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .vehicles-header {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+}
+
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 7px 11px;
+    border-radius: 4px;
+    margin-right: 6px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.edit-btn:hover {
+    background: #bfdbfe;
+}
+
+.delete-btn:hover {
+    background: #fecaca;
+}
+
